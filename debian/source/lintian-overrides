@@ -1,0 +1,5 @@
+python-kdl-py source: file-without-copyright-information
+python-kdl-py source: no-debian-changes
+python-kdl-py source: source-contains-prebuilt-windows-binary
+python-kdl-py source: source-is-missing
+python-kdl-py source: source-package-encodes-python-version
